@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300..700&display=swap');
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  background-color: #0C0D1E; 
+  scroll-behavior: smooth;
+}
+.nav{
+    display: flex;
+    justify-content: end;
+    gap:5vh;
+    font-family: "Teko", sans-serif;
+    font-weight: 600;
+    font-size: 3.2vh;
+    margin-right: 5vh;
+    margin-top: 2vh;      
+}
+.nav-link{
+    color:#edebeb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    text-shadow: 0 0 9px #c7b6de, 0 0 16px #c9b6e4;
+    color: #edebeb;
+}
+.apresentacao{
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    color: #b3b5db;
+    font-size: 4vh;
+    text-align: left;
+} 
+h4{
+    margin-left: 15vh;
+    margin-top: 25vh;
+    margin-bottom: 0vh;
+}
+h2{
+    color:#fff;
+    font-size: 13vh;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    text-align: left;
+    margin-left: 25vh;
+    margin-top: 0vh;
+    text-shadow: 0 0 4px #b3b5db, 0 0 6px #c9b6e4;
+    margin-bottom: 0vh;   
+}
+h3{
+    margin-left: 45vh;
+    margin-top: 0vh;
+}
+p{
+    color:#edebeb;
+    font-size: 20px;
+    font-family: "Ubuntu";
+    font-weight: 400;
+    margin-left: 3vh;
+}
+.objetivo{
+  margin: 10vh auto 0 auto; 
+  align-items: center;
+  gap:3vh;
+}
+.botao{
+  height: 35px;
+  width: 170px;
+  padding: 3px;
+  border: 1px solid #b3b5db;
+  background-color: transparent;
+  color: #edebeb;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  border-radius: 5px;
+  align-items: center; 
+  margin-left: 3vh; 
+}
+.botao:hover {
+  background-color: #1a1d45;
+  box-shadow: 0 0 8px #b3b5db,
+              0 0 15px #c9b6e4;
+  transform: translateY(-2px);
+}
+.botao a{
+  color:#fff;
+  text-decoration: none;
+  flex-wrap:wrap;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 600;
+  font-size: 20px;   
+}
+.home{
+    width: 4vh;
+    transition: color 0.3s ease;
+    border-radius: 35%;
+}
+.home:hover {
+    box-shadow: 0 0 10px #c7b6de,
+                0 0 20px #c9b6e4;
+    transform: scale(1.1);
+}
+.titulo{
+    color: #fff;
+    font-family: "Ubuntu";
+    font-weight: 600;
+    font-size: 35px;
+    text-align: center;
+    margin-top: 15vh;
+}
+.foto{
+  width: 300px;
+  height: 200px;
+  border-radius: 10%;
+  object-fit: cover;
+  border: 2px solid #c9b6e4;
+  box-shadow: 
+    0 0 5px #c9b6e4,
+    0 0 15px #b794f4,
+    0 0 30px #a26eea;
+}
+.sobre-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3vh;
+  color: #fff;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 200;
+  font-size: 23px;
+  margin: 0px auto 0px auto; 
+  width: 900px;
+}
+.sobre-texto {
+  max-width: 700px;
+}
+.softhardskills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5vh;
+  justify-content: center;
+  align-items: center; 
+}
+.card p {
+  width: 250px;
+  min-height: 180px; 
+  background-color: #141527;
+  border: 2px solid #c9b6e4;
+  border-radius: 15px;
+  box-shadow:
+    0 0 3px #c9b6e4,
+    0 0 6px #b794f4,
+    0 0 9px #a26eea;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  text-align: center;
+  padding: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 15vh;
+}
+.card p:hover {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 5px #c9b6e4,
+    0 0 15px #b794f4,
+    0 0 20px #a26eea;
+}
+.projeto-container{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 5vh;
+  justify-content:center;
+  align-items: center; 
+  margin-bottom: 10vh;
+}
+.projeto-card{
+  color:#fff;
+  width: 300px;
+  height: 450px; 
+  background-color: #141527;
+  border: 2px solid #c9b6e4;
+  border-radius: 3%;
+  box-shadow:
+    0 0 3px #c9b6e4,
+    0 0 6px #b794f4,
+    0 0 9px #a26eea;
+  padding: 10px;
+  gap: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: "Ubuntu", sans-serif;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1.5;
+}
+.projeto-card:hover {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 5px #c9b6e4,
+    0 0 15px #b794f4,
+    0 0 20px #a26eea;
+}
+.formacao-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 5vh;
+}
+.form-container {
+  height: 80vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;  
+}
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background-color: #141527;
+  padding:40px;
+  width: 40vh;
+  border-radius: 15px;
+  box-shadow:
+    0 0 3px #c9b6e4,
+    0 0 6px #b794f4,
+    0 0 9px #a26eea;
+  color:#fff;
+  font-family: "Ubuntu", sans-serif;
+  line-height:0.8;
+}
+input,
+textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+textarea {
+  min-height: 40px;
+  overflow: hidden;
+}
+.form-btn {
+  margin-top: 3vh;
+  padding: 10px;
+  border: 1px solid #b3b5db;
+  border-radius: 8px;
+  cursor: pointer;
+  background:transparent;
+  transition: color 0.3s ease;
+  color:#fff;
+   box-shadow:
+    0 0 3px #c9b6e4,
+    0 0 6px #b794f4,
+    0 0 9px #a26eea;
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+}
+.form-btn:hover {
+  background:transparent;
+  box-shadow: 0 0 8px #b3b5db,
+              0 0 15px #c9b6e4,
+              0 0 9px #a26eea;
+  transform: translateY(-5px);
+}
+.contato-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 120px;
+  margin-bottom: 80px;
+}
+.contato-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  margin: 0 10px;
+  border: 2px solid #c9b6e4; 
+  border-radius: 50%; 
+  color: #fff; 
+  font-size: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contato-link:hover {
+  transform: scale(1.1);
+  box-shadow:
+    0 0 5px #c9b6e4,
+    0 0 15px #b794f4,
+    0 0 20px #a26eea;
+}
+#redes{
+  width: 27px;
+}
+
