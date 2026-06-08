@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.container-global {
+  padding: 1.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+.titulo-global{
+    display: flex;
+    justify-content: space-between;
+    color: #c7d8e7;
+    margin: 1rem;
+}
+.titulo-global h1{
+    font-family: 'Poppins', sans-serif;
+    
+}
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1.5rem;
+  
+}
+
+.btn-salvar {
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  align-self: flex-end;
+}
+
+.btn-add,
+.btn-salvar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Poppins', sans-serif;
+  padding: 9px 18px;
+  border: 1px solid rgba(0, 174, 255, 0.35);
+  border-radius: 10px;
+  background: transparent;
+  color: #c7d8e7;
+  transform: scale(1.01);
+}
+
+.btn-add:hover,
+.btn-salvar:hover {
+  background: rgba(0, 174, 255, 0.15);
+  box-shadow: 0 0 6px rgba(0, 174, 255, 0.3);
+}
+
+.form-global {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 450px;
+  padding: 32px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(0, 174, 255, 0.35);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 6px rgba(0, 174, 255, 0.3);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-group label {
+  color: #c7d8e7;
+  font-size: 1rem;
+}
+
+.input-group input {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 174, 255, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #296e8e;
+  box-shadow: 0 0 3px rgba(0, 174, 255, 0.2);
+}
+
+.input-group select {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 174, 255, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+.input-group option{
+  color: #c7d8e7;
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 1rem;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 174, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+}
+
+.card-info h3 {
+  color: #c7d8e7;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.card-info p {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.card-acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-editar,
+.btn-deletar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 174, 255, 0.2);
+  background: transparent;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-editar { color: #60a5fa; }
+.btn-deletar { color: #f87171; }
+
+.btn-editar:hover { background: rgba(96, 165, 250, 0.1); }
+.btn-deletar:hover { background: rgba(248, 113, 113, 0.1); }
+
+.tabela-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 174, 255, 0.15);
+  width: 70%;
+  margin-top: 2rem;
+  
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Poppins', sans-serif;
+}
+
+.tabela thead tr {
+  background: rgba(0, 174, 255, 0.08);
+}
+
+.tabela th {
+  padding: 14px 20px;
+  text-align: left;
+  color: #60a5fa;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.tabela td {
+  padding: 14px 20px;
+  color: #c7d8e7;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0, 174, 255, 0.07);
+  
+}
+
+.tabela-vazia {
+  text-align: center;
+  color: #64748b;
+ 
+}
+
+.textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 174, 255, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+  color: white;
+  outline: none;
+  transition: 0.3s;
+  resize: none;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .titulo-global {
+    margin: 3rem;
+  }
+
+  .titulo-global h1 {
+    font-size: 1.8rem;
+  }
+
+  .tabela-container {
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .form-global {
+    padding: 25px;
+    gap: 20px;
+  }
+  
+  .tabela-container {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .tabela {
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .tabela th,
+  .tabela td {
+    padding: 10px 8px;
+    font-size: 0.75rem;
+    word-break: break-word;
+  }
+
+  .tabela th {
+    font-size: 0.7rem;
+  }
+
+  .tabela img {
+    width: 32px;
+    height: auto;
+  }
+
+  .btn-editar,
+  .btn-deletar {
+    width: 28px;
+    height: 28px;
+  }
+
+}
+
+@media (max-width: 450px) {
+  .container-global {
+    padding: 12px;
+  }
+
+  .titulo-global {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 4rem;
+    gap: 10px;
+  }
+
+  .titulo-global h1 {
+    font-size: 1.2rem;
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  .btn-add {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    margin: 0;
+  }
+
+  .btn-salvar {
+    width: 100%;
+    justify-content: center;
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .form-global {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+    gap: 14px;
+    border-radius: 12px;
+  }
+
+  .input-group {
+    gap: 6px;
+  }
+
+  .input-group label {
+    font-size: 0.85rem;
+  }
+
+  .input-group input,
+  .input-group select,
+  .textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: 0.85rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    margin: 0;
+    gap: 12px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .card-info h3 {
+    font-size: 0.9rem;
+  }
+
+  .card-info p {
+    font-size: 0.75rem;
+  }
+
+  .card-acoes {
+    gap: 6px;
+  }
+
+  .btn-editar,
+  .btn-deletar {
+    width: 28px;
+    height: 28px;
+  }
+  .tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 16px;
+    border-radius: 10px;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tabela {
+    min-width: 700px;
+    width: 100%;
+  }
+
+  .tabela th {
+    padding: 8px;
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+
+  .tabela td {
+    padding: 8px;
+    font-size: 0.75rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .tabela img {
+    width: 24px;
+    height: auto;
+    display: block;
+  }
+
+  .tabela-vazia {
+    padding: 20px;
+    font-size: 0.85rem;
+  }
+}

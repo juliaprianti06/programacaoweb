@@ -1,0 +1,67 @@
+.layout .mantine-AppShell-main {
+  background: linear-gradient(
+    180deg,
+    #03111f 0%,
+    #071d36 100%
+  );
+  min-height: 100vh;
+}
+
+.header {
+  background: #020b16;
+  border-bottom: 1px solid rgba(0, 174, 255, 0.15);
+}
+
+.sidebar {
+  background: #07111d;
+  border-right: 1px solid rgba(0, 174, 255, 0.12);
+}
+
+.nav-item {
+  border-radius: 6px;
+  color: #d9f3ff;
+  transition: 0.2s;
+  margin-bottom: 8px;
+}
+
+.nav-item .mantine-NavLink-label {
+  font-size: 15px;
+}
+
+.nav-item:hover {
+  background: transparent !important;
+}
+
+.nav-item[data-active="true"] {
+  background: rgba(0, 174, 255, 0.18);
+  border: 1px solid rgba(0, 174, 255, 0.35);
+  box-shadow: 0 0 12px rgba(0, 174, 255, 0.15);
+}
+
+@media (max-width: 768px) {
+  .mantine-AppShell-navbar {
+  z-index: 1000 !important;
+}
+  .nav-item .mantine-NavLink-label {
+    font-size: 14px;
+  }
+
+  .layout .mantine-AppShell-main {
+    padding: 12px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .nav-item .mantine-NavLink-label {
+    font-size: 13px;
+  }
+
+  .layout .mantine-AppShell-main {
+    padding: 8px;
+  }
+
+  .nav-item {
+    margin-bottom: 4px;
+  }
+}

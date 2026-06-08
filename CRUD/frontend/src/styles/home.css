@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@keyframes flutuar {
+  0%   { transform: translateY(0px); }
+  25%  { transform: translateY(-8px); }
+  50%  { transform: translateY(0px); }
+  75%  { transform: translateY(8px); }
+  100% { transform: translateY(0px); }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home {
+  background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url("../assets/img/planeta-terra.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 48px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(0, 174, 255, 0.15);
+  z-index: 100;
+  
+}
+
+.navbar-logo {
+  color: #00aeff;
+  font-family: "Orbitron", sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px #00aeff;
+}
+
+.navbar-login {
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 8px 25px;
+  background: transparent;
+  color: #c7d8e7;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  border: 1px solid rgba(0, 174, 255, 0.35);
+  transition: 0.3s ease;
+}
+
+.navbar-login:hover {
+  background: rgba(0, 174, 255, 0.3);
+  color: rgb(234, 234, 234);
+  box-shadow: 0 0 6px rgba(137, 179, 198, 0.4);
+  transform: scale(1.01);
+} 
+
+.titulo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding-bottom: 15vh;
+}
+
+.titulo h1 {
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+  text-shadow:
+    0 0 1px #00aeff,
+    0 0 5px #00aeff,
+    0 0 10px #00aeff,
+    0 0 20px #008cff;
+  letter-spacing: 8px;
+  animation: flutuar 6s ease-in-out infinite;
+}
+.login-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 12px;
+ background: radial-gradient(ellipse at 60% 50%, #0d0020 0%, #080010 60%, #000000 100%);
+}
+
+.login-section p {
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-section p:first-of-type {
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(0, 174, 255, 0.5);
+}
+
+.login-section p:last-of-type {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.923);
+  margin-bottom: 12px;
+}
+
+.login {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px;
+  background: rgba(0, 10, 30, 0.8);
+  border: 1px solid rgba(0, 174, 255, 0.35);
+  border-radius: 12px;
+  box-shadow:
+    0 0 20px rgba(0, 174, 255, 0.1),
+    0 10px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+}
+
+.form {
+  display: flex;
+  margin-bottom: 25px;
+  border: 1px solid rgba(0, 174, 255, 0.3);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 12px 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.toggle-btn.active {
+ background-color: rgba(0, 174, 255, 0.25);
+  color: #fff;
+  text-shadow: 0 0 8px rgba(0, 174, 255, 0.5);
+}
+
+.toggle-btn:not(.active):hover {
+  background-color: rgba(0, 174, 255, 0.05);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.input input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 174, 255, 0.2);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  color: white;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.input input::placeholder {
+  color: rgba(210, 206, 206, 0.744);
+}
+
+.input input:focus {
+  border-color: rgba(0, 174, 255, 0.6);
+  box-shadow: 0 0 10px rgba(0, 174, 255, 0.15);
+}
+
+.login-button {
+  font-family: 'Poppins', sans-serif;
+  background: rgba(0, 174, 255, 0.2);
+  color: #fff;
+  border: 1px solid rgba(0, 174, 255, 0.5);
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.login-button:hover {
+  background: rgba(0, 174, 255, 0.35);
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 174, 255, 0.3);
+}
+
+.mensagem-erro {
+  font-family: 'Poppins', sans-serif;
+  color: #ff6b6b;
+  font-size: 0.85rem;
+  text-align: center;
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+  max-width: 450px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 24px;
+  }
+
+  .navbar-logo {
+    font-size: 1rem;
+    letter-spacing: 2px;
+  }
+
+  .titulo h1 {
+    font-size: 1.4rem;
+    letter-spacing: 4px;
+  }
+
+  .login-section p:first-of-type {
+    font-size: 1.2rem;
+  }
+
+  .login {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .navbar-logo {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+  }
+
+  .navbar-login {
+    padding: 6px 14px;
+    font-size: 0.85rem;
+  }
+
+  .titulo h1 {
+    font-size: 0.95rem;
+    letter-spacing: 2px;
+  }
+
+  .login-section p:first-of-type {
+    font-size: 1rem;
+  }
+
+  .login-section p:last-of-type {
+    font-size: 0.8rem;
+  }
+
+  .login {
+    padding: 20px 16px;
+    width: 95%;
+    border-radius: 8px;
+  }
+
+  .login-section {
+    padding: 2rem 0.5rem;
+  }
+  .toggle-btn {
+    font-size: 0.85rem;
+    padding: 10px 6px;
+  }
+
+  .input input {
+    padding: 20px 24px;
+    font-size: 0.85rem;
+  }
+
+  .login-button {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+}

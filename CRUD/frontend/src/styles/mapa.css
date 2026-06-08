@@ -1,0 +1,62 @@
+.dashboard {
+  min-height: 100vh;
+  background: #071426;
+  padding: 2px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.dashboard p {
+  font-size: 1.1rem;
+  color: #c7d8e7;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.mapa-container {
+  width: 90%;
+  margin: auto;
+  overflow: hidden;
+  
+}
+.leaflet-pane {
+  z-index: 0;
+}
+
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 0;
+}
+@media (max-width: 768px) {
+  .dashboard p {
+    display: flex;
+    justify-content: center;
+    font-size: 0.95rem;
+    margin-top: 5rem;
+    margin-bottom: 1rem;
+  }
+
+  .mapa-container {
+    width: 100%;
+    padding: 0 8px;
+    z-index: 0;
+  }
+
+  .mapa-container .leaflet-container {
+    height: 350px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .dashboard p {
+    font-size: 0.85rem;
+  }
+
+  .mapa-container .leaflet-container {
+    height: 250px;
+  }
+}
